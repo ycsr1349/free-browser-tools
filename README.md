@@ -28,3 +28,5 @@ Maintained by Leo Wong.
 ## What belongs here
 
 Something qualifies if it runs in the browser, is useful without an account, and is free at the point of use. Pull requests are welcome – one line per tool, same format as above.
+
+Browser API details these tools work around are usually documented on [MDN Web Docs](https://developer.mozilla.org).
