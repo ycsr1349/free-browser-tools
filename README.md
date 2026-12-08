@@ -6,24 +6,24 @@ Maintained by Leo Wong.
 
 ## Games
 
-- **Meowdoku** – a daily cat logic puzzle. One cat per row, column and colour region, and every board is generated with exactly one solution. https://meowdokugame.app
-- **Every Last Grain** – dig a desert by the kilo and hunt down 14 hidden finds. https://playeverylastgrain.com
-- **Mottle** – a hide-and-seek puzzle you can finish in a coffee break. https://mottlegameonline.com
-- **Friendvent** – an advent calendar you share with friends; opening a door needs no account. https://friendvent.com
+- **Meowdoku** – a daily cat logic puzzle. One cat per row, column and colour region, and every board is generated with exactly one solution. [Play Meowdoku](https://meowdokugame.app)
+- **Every Last Grain** – dig a desert by the kilo and hunt down 14 hidden finds. [Play Every Last Grain](https://playeverylastgrain.com)
+- **Mottle** – a hide-and-seek puzzle you can finish in a coffee break. [Play Mottle](https://mottlegameonline.com)
+- **Friendvent** – an advent calendar you share with friends; opening a door needs no account. [Open Friendvent](https://friendvent.com)
 
 ## Guides and companions
 
-- **GTA 6 Companion** – completion percentage, collectibles and map coverage for Leonida. https://gta6companion.org
-- **Wulin Codex** – Phantom Blade Zero bosses, weapons and Phantom Edge locations. https://wulincodex.com
-- **Noillirk Daily** – daily climb answers and the rules behind them. https://noillirkdaily.org
+- **GTA 6 Companion** – completion percentage, collectibles and map coverage for Leonida. [gta6companion.org](https://gta6companion.org)
+- **Wulin Codex** – Phantom Blade Zero bosses, weapons and Phantom Edge locations. [wulincodex.com](https://wulincodex.com)
+- **Noillirk Daily** – daily climb answers and the rules behind them. [noillirkdaily.org](https://noillirkdaily.org)
 
 ## Utilities
 
-- **Blank Calendar Printable** – monthly calendar PDFs you can print without an account. https://calendarprintable.org
-- **Morse Code Translator** – text to Morse and back, with proper audio timing. https://morse-code-translator.org
-- **Image to Image AI** – five free edits a day, no signup. https://imgtoimg-ai.net
-- **Clean Video Saver** – save Instagram reels and videos without a watermark. https://cleanvideosaver.com
-- **Krawlup** – checks what AI assistants answer about your product, and which sources they cite. https://krawlup.com
+- **Blank Calendar Printable** – monthly calendar PDFs you can print without an account. [calendarprintable.org](https://calendarprintable.org)
+- **Morse Code Translator** – text to Morse and back, with proper audio timing. [morse-code-translator.org](https://morse-code-translator.org)
+- **Image to Image AI** – five free edits a day, no signup. [imgtoimg-ai.net](https://imgtoimg-ai.net)
+- **Clean Video Saver** – save Instagram reels and videos without a watermark. [cleanvideosaver.com](https://cleanvideosaver.com)
+- **Krawlup** – checks what AI assistants answer about your product, and which sources they cite. [krawlup.com](https://krawlup.com)
 
 ## What belongs here
 
