@@ -16,6 +16,7 @@ Maintained by Leo Wong.
 - **GTA 6 Companion** – completion percentage, collectibles and map coverage for Leonida. [gta6companion.org](https://gta6companion.org)
 - **Wulin Codex** – Phantom Blade Zero bosses, weapons and Phantom Edge locations. [wulincodex.com](https://wulincodex.com)
 - **Noillirk Daily** – daily climb answers and the rules behind them. [noillirkdaily.org](https://noillirkdaily.org)
+- **Payback 3 Map** – an interactive companion map for Payback 3: 92 gang base icons and 63 named locations, searchable by name or code, with a local checklist you can export. [payback3map.com](https://payback3map.com/)
 
 ## Utilities
 
